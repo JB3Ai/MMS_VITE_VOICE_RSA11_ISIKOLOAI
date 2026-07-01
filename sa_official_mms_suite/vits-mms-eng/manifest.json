@@ -1,0 +1,16 @@
+{
+  "source_repo": "facebook/mms-tts",
+  "source_subfolder": "full_models/eng",
+  "language_code": "eng",
+  "downloaded_files": [
+    "G_100000.pth",
+    "config.json",
+    "vocab.txt",
+    "tokens.txt"
+  ],
+  "notes": [
+    "G_100000.pth is the official Meta MMS TTS checkpoint.",
+    "This script does not convert the checkpoint to ONNX.",
+    "tokens.txt is generated from vocab.txt for downstream tooling."
+  ]
+}
